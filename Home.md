@@ -23,7 +23,8 @@
 
 ## 클린 코드 컨벤션
 
-[프로젝트 클린 코드 관련 작성글](https://buttercup-loan-b58.notion.site/PR-6ff956542927432aa2b54ebd02342f31)
+[Dott 프로젝트 클린 코드 관련 작성글](https://buttercup-loan-b58.notion.site/PR-6ff956542927432aa2b54ebd02342f31)
+[Dott 프로젝트 클린 코드 관련 작성글2](https://buttercup-loan-b58.notion.site/102e7dccec7a4548af095600e1b0c0a2)
 * 선언형 프로그래밍을 지향한다.
 * 추상화 수준을 통일한다. -> page / UI / component 예시로 왼쪽 부터 오른 쪽으로 내려갈수록 추상화 수준이 낮아진다(명령적인 코드로 변환됨).
 * 폴더와, 파일 분류 컨벤션을 따른다.
