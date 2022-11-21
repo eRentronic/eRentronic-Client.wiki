@@ -15,7 +15,11 @@
 ![캡처](https://user-images.githubusercontent.com/88314186/203003520-a68f0c29-513f-42cd-8b2b-ae4985c7e3fb.JPG)
 
 * 프론트 팀은 Discussion을 이용하여 토론을 진행할 수 있다.
+[프론트 팀 Disucussion](https://github.com/eRentronic/eRentronic-Client/discussions)
 
+* 트러블 슈팅, 학습 관련 내용은 Notion을 통해 기록한다.
+
+* PR시 팀원이 코드 리뷰를 진행 후 confirm 한다. 이는 리뷰 컨벤션을 따른다.
 
 ## 클린 코드 컨벤션
 
@@ -28,6 +32,8 @@
 
 * 함수 네이밍은 동사 + 명사/ 명확한 네이밍(줄임X, 길더라도 동작 정확히 명시)
 * 디자인 시스템 컴포넌트 개발시 기능 구현 뿐만 아닌 팀원과의 사용을 고려한다. -> 라이브러리 개발이라 생각하면 좋다
+
+
 
 ## 폴더/파일 컨벤션
 
